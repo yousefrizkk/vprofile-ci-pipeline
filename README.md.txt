@@ -1,5 +1,13 @@
 # 📝 Documentation: How to Run the VProfile Project
 
+## ☁️ Cloud Infrastructure
+This CI pipeline was deployed on AWS using multiple EC2 instances:
+- Jenkins EC2 instance
+- SonarQube EC2 instance
+- Nexus EC2 instance
+
+All services were configured and connected using private IP communication within the same VPC.
+
 ## 1️⃣ Overview
 
 This Jenkins pipeline integrates the following DevOps tools:
